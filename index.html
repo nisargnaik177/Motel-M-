@@ -446,64 +446,137 @@ footer{background:#141424;color:rgba(255,255,255,0.62);padding:44px 5% 24px}
 .hero-inner>*:nth-child(4){animation-delay:.55s}
 .hero-inner>*:nth-child(5){animation-delay:.7s}
 </style>
+<style>
+:root{--gold:#f5c458;--gold-dark:#edb644;--cream:#f8f6f0}
+html{scroll-padding-top:80px}
+nav{box-shadow:none;white-space:nowrap}
+.nav-logo,.nav-links a,.stay a,.sticky-bar a,.btn-book,.room-name{font-family:'DM Sans',sans-serif;letter-spacing:normal}
+.nav-logo{font-size:20px}
+.nav-links{gap:clamp(12px,1.6vw,26px)}
+.nav-phone{color:white!important}
+.nav-cta,.stay a,.btn-book{display:inline-flex;justify-content:center;align-items:center;min-height:46px}
+.stay{background:var(--cream);color:var(--navy);display:grid;grid-template-columns:46% 54%;align-items:stretch}
+.stay-copy{padding:clamp(38px,5vw,90px) 3vw clamp(38px,5vw,90px) 5vw;align-self:center}
+.stay img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;position:absolute;inset:0}
+.stay-photo{position:relative;min-width:0}
+.stay-photo span{position:absolute;bottom:18px;right:20px;background:#0d1b3ede;color:white;padding:5px 14px;border-radius:20px;font-size:13px}
+.stay small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#805714}
+.stay h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em;line-height:1.08}
+.stay h1{font-size:clamp(38px,4.5vw,78px);color:var(--navy);margin:16px 0 20px}
+.stay p{max-width:38ch;font-size:17px;line-height:1.55}
+.stay-actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 14px}
+.stay-actions a{padding:12px 18px;border-radius:6px;background:var(--gold);color:var(--navy);font-weight:700}
+.stay-actions a+a{background:transparent;border:1px solid var(--navy)}
+.stay-actions a:hover{background:var(--navy);color:white}
+.stay .terms{font-size:14px;color:#45506a;max-width:48ch}
+.terms a{display:inline;color:inherit;text-decoration:underline}
+.rooms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.room-footer{flex-wrap:wrap;gap:12px}
+.room-footer .btn-book{width:100%;background:var(--gold);color:var(--navy)}
+.room-footer .btn-book:hover{background:var(--navy);color:white}
+a:focus-visible,button:focus-visible{outline:3px solid #287de3;outline-offset:3px}
+@media(max-width:980px){.nav-links a:not(.nav-phone):not(.nav-cta){display:none}}
+@media(max-width:768px){
+.stay,.rooms-grid{grid-template-columns:1fr}
+.stay-photo{grid-row:1;height:clamp(165px,52vw,300px)}
+.stay-copy{padding:24px 5% 30px}
+.stay h1{font-size:clamp(32px,8vw,44px);margin:9px 0 12px}
+.stay p{font-size:16px}
+.stay-actions{margin:16px 0 10px}
+.stay-actions a{padding:11px;font-size:15px;flex:1;white-space:nowrap}
+.sticky-bar{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+.sticky-bar a{font-size:16px}
+body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+.wa-float{display:none}
+}
+@media(max-width:560px){.nav-links .nav-phone{display:none}.nav-logo{font-size:16px}.nav-cta{padding:9px 12px}nav{height:58px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
  
 <nav>
   <div class="nav-logo">Motel M <span>Lewisburg</span></div>
   <div class="nav-links">
-    <a href="tel:3046456451" class="nav-phone">📞 (304) 645-6451</a>
+    <a href="tel:3046456451" class="nav-phone">(304) 645-6451</a>
     <a href="#rooms">Rooms</a>
     <a href="#location">Location</a>
     <a href="#offers">Offers</a>
     <a href="/extended-stay-lewisburg-wv.html">Weekly &amp; Monthly</a>
     <a href="/motel-m-lewisburg-policies.html">Policies</a>
-    <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="nav-cta">Check Availability · Book Direct</a>
+    <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="nav-cta">Check rates</a>
   </div>
 </nav>
- 
-<div class="urgency-bar">
-  📍 Lewisburg, WV · King &amp; Double Rooms · <span>Book Direct for Our Best Available Rate</span> · Free Parking · Free WiFi · No Hidden Fees
-</div>
- 
-<div class="hero">
-  <div class="hero-bg"><img fetchpriority="high" src="images/exterior-main.jpg" alt="Motel M Lewisburg WV exterior — affordable motel near downtown"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-inner">
-    <div class="hero-badge">★★★★ 4.1 · 389 Google Reviews · Lewisburg, WV</div>
-    <h1>Affordable Hotel in Downtown Lewisburg, WV — Book Direct &amp; Save</h1>
-    <p class="hero-sub">A clean, affordable motel-style hotel in Lewisburg, West Virginia — steps from historic downtown. King &amp; Double rooms available. <strong>Book direct for our best available rate, backed by our Rate Match Guarantee.</strong> Free parking, free WiFi, no hidden fees.</p>
-    <div class="hero-ctas">
-      <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="btn-primary">✓ Check Availability &amp; Book Direct</a>
-      <a href="tel:3046456451" class="btn-outline">📞 Call to Reserve</a>
+<div class="stay">
+  <div class="stay-copy">
+    <small>Motel M · Lewisburg, WV</small>
+    <h1>Settle in for a night or stay a little longer.</h1>
+    <p>Choose a king bed or two doubles in Lewisburg, West Virginia. Free parking and Wi-Fi come with every stay.</p>
+    <div class="stay-actions">
+      <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1">Check rates →</a>
+      <a href="tel:3046456451" aria-label="Call Motel M at 304-645-6451">Call to book</a>
     </div>
-    <div class="hero-trust">
-      <div class="trust-chip">Free Parking</div>
-      <div class="trust-chip">Free WiFi</div>
-      <div class="trust-chip">No Hidden Fees</div>
-      <div class="trust-chip">4.1★ Google Rated</div>
-      <div class="trust-chip">Steps from Downtown</div>
-    </div>
+    <p class="terms">Select your dates on the next screen for live rates. A $100 refundable deposit is required at check-in. <a href="/motel-m-lewisburg-policies.html">View policies</a></p>
+  </div>
+  <div class="stay-photo">
+    <img fetchpriority="high" src="images/king-room-main.jpg" alt="King bed and blue accent wall at Motel M Lewisburg">
+    <span>King Room</span>
   </div>
 </div>
+<section class="rooms-wrap" id="rooms">
+  <div class="section-label">Accommodations</div>
+  <h2>Choose your room</h2>
+  <p class="section-sub">Check-in from 3 PM · Checkout by 11 AM · <a href="/extended-stay-lewisburg-wv.html">Weekly and monthly stays</a></p>
+  <div class="rooms-grid">
  
-<div class="banner">
-  <div class="banner-left">
-    <h3>Book Direct. Skip the Fees.</h3>
-    <p>Third-party sites like Booking.com and Expedia typically add service fees on top of the room rate. When you book direct — by phone, WhatsApp, or this website — you get our best available rate, with nothing added on top.</p>
-    <div class="perks">
-      <div class="perk">Rate Match Guarantee</div>
-      <div class="perk">Tax shown upfront, no surprises</div>
-      <div class="perk">Free parking included every stay</div>
-      <div class="perk">Talk to a real person</div>
-      <div class="perk">Flexible cancellation</div>
+    <div class="room-card">
+      <div class="room-photos" id="king-slider" style="position:relative;height:340px;overflow:hidden;cursor:pointer;" onclick="openLightbox('king',0)">
+        <img loading="lazy" decoding="async" id="king-img" src="images/king-room-main.jpg" alt="King room Motel M Lewisburg WV — king bed blue accent wall" style="width:100%;height:100%;object-fit:cover;transition:opacity .3s">
+        <div class="room-badge">Most Popular</div>
+        <button onclick="event.stopPropagation();slideRoom('king',-1)" style="position:absolute;left:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8249;</button>
+        <button onclick="event.stopPropagation();slideRoom('king',1)" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8250;</button>
+        <div id="king-dots" style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:5px;z-index:2;"></div>
+        <div style="position:absolute;bottom:8px;right:10px;background:rgba(0,0,0,0.5);color:#fff;font-size:11px;padding:2px 7px;border-radius:10px;z-index:2;">Tap to view</div>
+      </div>
+      <div class="room-body">
+        <div class="room-type">King Bed · 1 Guest or Couple</div>
+        <div class="room-name">King Room</div>
+        <p class="room-desc">Stretch out in a king bed with a flat-screen TV and individual temperature controls.</p>
+        <div class="room-amenities">
+          <span class="amenity">King Bed</span><span class="amenity">Free WiFi</span><span class="amenity">Flat-Screen TV</span><span class="amenity">A/C &amp; Heat</span><span class="amenity">Free Parking</span><span class="amenity">Sitting Chair</span>
+        </div>
+        <div class="room-footer">
+          
+          <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="btn-book">Check rates &amp; availability</a>
+        </div>
+      </div>
     </div>
-  </div>
-  <div>
-    <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="btn-primary" style="white-space:nowrap;font-size:18px">Book Direct Now →</a>
-  </div>
-</div>
  
+    <div class="room-card">
+      <div class="room-photos" id="double-slider" style="position:relative;height:340px;overflow:hidden;cursor:pointer;" onclick="openLightbox('double',0)">
+        <img loading="lazy" decoding="async" id="double-img" src="images/double-room-main.jpg" alt="Double room two beds Motel M Lewisburg WV" style="width:100%;height:100%;object-fit:cover;transition:opacity .3s">
+        <div class="room-badge" style="background:var(--navy);color:var(--gold)">Best Value</div>
+        <button onclick="event.stopPropagation();slideRoom('double',-1)" style="position:absolute;left:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8249;</button>
+        <button onclick="event.stopPropagation();slideRoom('double',1)" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8250;</button>
+        <div id="double-dots" style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:5px;z-index:2;"></div>
+        <div style="position:absolute;bottom:8px;right:10px;background:rgba(0,0,0,0.5);color:#fff;font-size:11px;padding:2px 7px;border-radius:10px;z-index:2;">Tap to view</div>
+      </div>
+      <div class="room-body">
+        <div class="room-type">Two Beds · Families &amp; Groups</div>
+        <div class="room-name">Double Room</div>
+        <p class="room-desc">Two full beds and extra floor space for friends or families traveling together.</p>
+        <div class="room-amenities">
+          <span class="amenity">2 Full Beds</span><span class="amenity">Free WiFi</span><span class="amenity">Flat-Screen TV</span><span class="amenity">A/C &amp; Heat</span><span class="amenity">Free Parking</span><span class="amenity">Luggage Rack</span>
+        </div>
+        <div class="room-footer">
+          
+          <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="btn-book">Check rates &amp; availability</a>
+        </div>
+      </div>
+    </div>
+ 
+  </div>
+</section>
 <section>
   <div class="section-label">Our Property</div>
   <h2>See Motel M Lewisburg.</h2>
@@ -557,66 +630,6 @@ footer{background:#141424;color:rgba(255,255,255,0.62);padding:44px 5% 24px}
   </div>
 </section>
  
-<section class="rooms-wrap" id="rooms">
-  <div class="section-label">Accommodations</div>
-  <h2>Simple Rooms Done Right.</h2>
-  <p class="section-sub">Clean, comfortable rooms with everything you need — at a price that makes sense. No resort fees. No parking charges. No surprises.</p>
-  <div class="rooms-grid">
- 
-    <div class="room-card">
-      <div class="room-photos" id="king-slider" style="position:relative;height:340px;overflow:hidden;cursor:pointer;" onclick="openLightbox('king',0)">
-        <img loading="lazy" decoding="async" id="king-img" src="images/king-room-main.jpg" alt="King room Motel M Lewisburg WV — king bed blue accent wall" style="width:100%;height:100%;object-fit:cover;transition:opacity .3s">
-        <div class="room-badge">Most Popular</div>
-        <button onclick="event.stopPropagation();slideRoom('king',-1)" style="position:absolute;left:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8249;</button>
-        <button onclick="event.stopPropagation();slideRoom('king',1)" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8250;</button>
-        <div id="king-dots" style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:5px;z-index:2;"></div>
-        <div style="position:absolute;bottom:8px;right:10px;background:rgba(0,0,0,0.5);color:#fff;font-size:11px;padding:2px 7px;border-radius:10px;z-index:2;">Tap to view</div>
-      </div>
-      <div class="room-body">
-        <div class="room-type">King Bed · 1 Guest or Couple</div>
-        <div class="room-name">King Room</div>
-        <p class="room-desc">A spacious king bed with distinctive headboard design, hardwood-style floors, flat-screen TV, and your own AC unit. Clean, quiet, and comfortable — exactly what you need for a great night in Lewisburg.</p>
-        <div class="room-amenities">
-          <span class="amenity">King Bed</span><span class="amenity">Free WiFi</span><span class="amenity">Flat-Screen TV</span><span class="amenity">A/C &amp; Heat</span><span class="amenity">Free Parking</span><span class="amenity">Sitting Chair</span>
-        </div>
-        <div class="room-footer">
-          <div class="price-wrap">
-            <div class="ota-price">OTA listings often add booking fees</div>
-            <div class="price" style="font-size:20px;">Direct Rate <span>see pricing &amp; book</span></div>
-          </div>
-          <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="btn-book">Book Now</a>
-        </div>
-      </div>
-    </div>
- 
-    <div class="room-card">
-      <div class="room-photos" id="double-slider" style="position:relative;height:340px;overflow:hidden;cursor:pointer;" onclick="openLightbox('double',0)">
-        <img loading="lazy" decoding="async" id="double-img" src="images/double-room-main.jpg" alt="Double room two beds Motel M Lewisburg WV" style="width:100%;height:100%;object-fit:cover;transition:opacity .3s">
-        <div class="room-badge" style="background:var(--navy);color:var(--gold)">Best Value</div>
-        <button onclick="event.stopPropagation();slideRoom('double',-1)" style="position:absolute;left:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8249;</button>
-        <button onclick="event.stopPropagation();slideRoom('double',1)" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.55);color:#fff;border:none;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;line-height:1;z-index:2;">&#8250;</button>
-        <div id="double-dots" style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:5px;z-index:2;"></div>
-        <div style="position:absolute;bottom:8px;right:10px;background:rgba(0,0,0,0.5);color:#fff;font-size:11px;padding:2px 7px;border-radius:10px;z-index:2;">Tap to view</div>
-      </div>
-      <div class="room-body">
-        <div class="room-type">Two Beds · Families &amp; Groups</div>
-        <div class="room-name">Double Room</div>
-        <p class="room-desc">Two full beds, more floor space, wall-mounted flat-screen TV, and all the essentials done right. Great for families visiting Lewisburg, two friends splitting the cost, or anyone who wants extra room.</p>
-        <div class="room-amenities">
-          <span class="amenity">2 Full Beds</span><span class="amenity">Free WiFi</span><span class="amenity">Flat-Screen TV</span><span class="amenity">A/C &amp; Heat</span><span class="amenity">Free Parking</span><span class="amenity">Luggage Rack</span>
-        </div>
-        <div class="room-footer">
-          <div class="price-wrap">
-            <div class="ota-price">OTA listings often add booking fees</div>
-            <div class="price" style="font-size:20px;">Direct Rate <span>see pricing &amp; book</span></div>
-          </div>
-          <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="btn-book">Book Now</a>
-        </div>
-      </div>
-    </div>
- 
-  </div>
-</section>
  
 <div class="photo-showcase">
   <div class="section-label">Photo Gallery</div>
@@ -945,8 +958,8 @@ document.getElementById("sms-full-form").addEventListener("submit", function(e) 
  
 <a href="https://wa.me/13046456451" class="wa-float" title="WhatsApp">💬</a>
 <div class="sticky-bar">
-  <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="sb-book">King &amp; Double — Check Availability</a>
-  <a href="tel:3046456451" class="sb-call">📞 Call</a>
+  <a href="https://reservation.asiwebres.com/v5/RoomAvailability.aspx?id=cd426d9eba2f4114a2b72e1dc379a379&amp;lang=en&amp;Curr=1" class="sb-book">Check rates</a>
+  <a href="tel:3046456451" class="sb-call">Call now</a>
 </div>
  
  
@@ -1080,5 +1093,15 @@ lb.addEventListener('touchend',e=>{
  
  
 <script>document.querySelectorAll(".js-year").forEach(function(el){el.textContent=new Date().getFullYear();});</script>
+<script>
+document.addEventListener('click', function(e) {
+  const link = e.target.closest('a[href]');
+  if (!link || typeof gtag !== 'function') return;
+  const action = link.protocol === 'tel:' ? 'phone_click' :
+    link.hostname === 'wa.me' ? 'whatsapp_click' :
+    link.hostname === 'reservation.asiwebres.com' ? 'booking_engine_click' : '';
+  if (action) gtag('event', action, {link_location: link.closest('nav, .stay, #rooms, .sticky-bar, footer, section')?.className || link.parentElement.tagName});
+});
+</script>
 </body>
 </html>
